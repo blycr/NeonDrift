@@ -1,0 +1,10 @@
+﻿霓驰 NEON DRIFT  ·  豆包  |  本地开发源码
+
+将整个压缩包解压到本地，用 Godot 4.7.1 标准版导入 NeonDrift/project.godot。
+等首次资源导入结束后按 F5，在主菜单选择「故事模式」。建议用支持 Vulkan 的显卡。
+入口为 scenes/run.tscn。驾驶与流程入口在 scripts/run.gd，电台、音效与音乐管理在 scripts/audio.gd。
+assets 中保留原始音频、音乐可视化数据、模型、贴图和片头视频。着色器在 shaders，项目测试在 tests。
+编辑器首次导入会重建 .godot。Windows 导出预设为 Windows Desktop，需安装对应导出模板。
+默认输出位置是 Build/Windows/NeonDrift.exe。导出前先创建 Build/Windows 目录。
+游戏不会从这个压缩包继承开发机存档。使用同一 Windows 账户启动时可能读到已有的游戏进度。
+相关署名和引擎许可见许可目录。包内未附制作账号、凭据、开发日志或录屏。

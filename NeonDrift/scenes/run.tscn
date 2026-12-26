@@ -1,0 +1,58 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/run.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/skyline.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/highway.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/craft.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/chase.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/interface.gd" id="7"]
+
+[sub_resource type="BoxShape3D" id="Hull"]
+size = Vector3(2.46, 1.04, 3.92)
+
+[node name="Run" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Skyline" type="WorldEnvironment" parent="."]
+script = ExtResource("2")
+
+[node name="Highway" type="Node3D" parent="."]
+script = ExtResource("3")
+
+[node name="Pilot" type="Node3D" parent="."]
+script = ExtResource("4")
+
+[node name="HullSweep" type="ShapeCast3D" parent="Pilot"]
+position = Vector3(0, 1, 0)
+shape = SubResource("Hull")
+collision_mask = 2
+max_results = 1
+margin = 0.03
+
+[node name="Chase" type="Camera3D" parent="."]
+current = true
+keep_aspect = 0
+near = 0.12
+far = 3650.0
+script = ExtResource("5")
+
+[node name="Instruments" type="CanvasLayer" parent="."]
+
+[node name="HUD" type="Control" parent="Instruments"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("6")
+
+[node name="Interface" type="Control" parent="Instruments"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("7")

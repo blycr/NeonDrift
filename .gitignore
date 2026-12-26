@@ -1,0 +1,12 @@
+.godot/
+NeonDrift/.godot/
+Build/
+*.exe
+*.pck
+*.avi
+*.mp4
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

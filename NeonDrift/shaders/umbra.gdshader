@@ -1,0 +1,42 @@
+shader_type spatial;
+render_mode cull_disabled, diffuse_burley, specular_schlick_ggx;
+uniform sampler2D plate : filter_linear_mipmap_anisotropic, repeat_enable;
+uniform sampler2D detail_map : filter_linear_mipmap_anisotropic, repeat_disable;
+uniform float clock;
+uniform float struck;
+uniform vec3 impact;
+varying vec3 local;
+varying vec3 position;
+void vertex(){local=VERTEX;position=(MODEL_MATRIX*vec4(VERTEX,1.)).xyz;}
+void fragment(){
+	float id=round(COLOR.r*15.);
+	vec3 n=dot(NORMAL,VIEW)>0.?NORMAL:-NORMAL;
+	vec2 atlas=(vec2(mod(id,4.),floor(id/4.))+.009+.982*fract(UV*.37))*.25;
+	vec2 dx=dFdx(UV)*.090835,dy=dFdy(UV)*.090835;
+	vec3 nm=textureGrad(detail_map,atlas,dx,dy).xyz*2.-1.;
+	vec3 u0=cross(dFdy(VERTEX),n),v0=cross(n,dFdx(VERTEX));
+	vec3 t=u0*dx.x+v0*dy.x,b=u0*dx.y+v0*dy.y;
+	n=normalize(n+.73*(t*nm.x+b*nm.y)*inversesqrt(max(1.e-12,max(dot(t,t),dot(b,b)))));
+	NORMAL=n;
+	vec3 nw=mat3(INV_VIEW_MATRIX)*n;
+	vec3 rim=vec3(.94,.116,.011);
+	float lip=pow(1.-abs(dot(n,VIEW)),3.);
+	vec3 grain=textureGrad(plate,atlas,dx,dy).rgb;
+	float finish=clamp(.58*COLOR.g+.42*grain.r+.4*COLOR.b,.21,1.06);
+	vec3 metal=mix(vec3(.012,.009,.026),vec3(.13,.141,.195),.09+.56*COLOR.b);
+	if(id==2.||id==5.)metal*=id==2.?1.6:3.6;
+	ALBEDO=metal*finish;
+	ROUGHNESS=.214+.31*grain.g;
+	METALLIC=.71;
+	AO=COLOR.g;
+	CLEARCOAT=.69;
+	CLEARCOAT_ROUGHNESS=.14;
+	vec3 bounce=vec3(.03,.035,.072)*max(0.,nw.y)+rim*(.35*lip+.21*pow(abs(nw.x),7.));
+	bounce+=vec3(.076,.003,.014)*exp(-abs(local.y+2.)*.47)*max(.14,nw.z);
+	bounce+=vec3(.07,.097,.19)*exp(-abs(nw.y-.65)*6.);
+	float u=.72+.24*sin(clock*3.+abs(local.x)*.13)+.26*max(0.,sin(local.x*.35-clock*4.));
+	if(id==8.) bounce=vec3(3.67,.002,.031)*u;
+	if(id==10.) bounce=vec3(5.2,.013,.57)*u;
+	float pulse=(1.-smoothstep(1.1,7.1,distance(position,impact)))*struck;
+	EMISSION=bounce*finish*mix(.31,1.,step(7.,id))+vec3(1.35,.27,.024)*lip*max(0.,nw.y)+vec3(.06,1.6,2.)*pulse*(.5+lip);
+}

@@ -1,0 +1,91 @@
+﻿霓驰 NEON DRIFT  |  音效来源与授权  /  Sound credits
+
+音效按游戏需求做了剪辑、均衡、变速、声像、混音或循环处理。原素材的作者、来源及许可如下。
+Edits include cuts, EQ, speed, panning, mixing and loop crossfades. Licenses apply to the listed audio sources.
+
+40 CC0 water / splash / slime SFX  —  rubberduck
+https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+breaker / wash
+
+50 CC0 retro / synth SFX  —  rubberduck
+https://opengameart.org/content/50-cc0-retro-synth-sfx
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+reward_cell / rupture / sweep
+
+50 CC0 Sci-Fi SFX  —  rubberduck
+https://opengameart.org/content/50-cc0-sci-fi-sfx
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+countdown / detonate / lock / shear / slingshot / warning_laser / warning_patrol
+
+75 CC0 breaking / falling / hit sfx  —  rubberduck
+https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+crash / edge_left / edge_right / knock_high / knock_low / lance_hit / landing / shear
+
+Air whoosh  —  pyranostudios
+https://opengameart.org/content/air-whoosh
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+scrape / sonic_boom / wash
+
+Car tire squeal skid loop  —  audible-edge (Tom Haigh)
+https://opengameart.org/content/car-tire-squeal-skid-loop
+CC-BY 3.0  https://creativecommons.org/licenses/by/3.0/
+drift_charge
+
+Crash Collision  —  qubodup
+https://opengameart.org/content/crash-collision
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+damage
+
+Drag Racing SFX  —  Fun Gi Development
+https://opengameart.org/content/drag-racing-sfx
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+engine / overflight
+
+Electric Sound Effects Library  —  Little Robot Sound Factory
+www.littlerobotsoundfactory.com
+https://opengameart.org/content/electric-sound-effects-library
+CC-BY 3.0  https://creativecommons.org/licenses/by/3.0/
+approach / beam_charge / boost_start / chapter_clear / combo / finish_burst / go / pause / resonate / resume / reward_gate / reward_near / reward_repair / slingshot / turn / ui_move / ui_select
+
+Interface Sounds  —  Kenney
+https://opengameart.org/content/interface-sounds
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+depleted / knock_bad / knock_good / knock_high / knock_low / resume / reward_cell / reward_surplus / strike_synth / ui_back / ui_move / ui_select
+
+Rain + Long Thunder  —  WuxiaScrub
+https://opengameart.org/content/rain-long-thunder
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+downpour / rupture / thunder
+
+Rocket Engine  —  theMinesAreShakin
+https://opengameart.org/content/rocket-engine
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+boost / breaker / overflight
+
+Sci-Fi Sound Effects Library  —  Little Robot Sound Factory
+www.littlerobotsoundfactory.com
+https://opengameart.org/content/sci-fi-sound-effects-library
+CC-BY 3.0  https://creativecommons.org/licenses/by/3.0/
+beam_cast / boost_start / crash / detonate / finish_burst / go / lance_hit / lock / overflight / results_down / rupture / shear / sonic_boom / sweep / warning_laser
+
+Sci-Fi Sounds  —  Kenney
+https://opengameart.org/content/sci-fi-sounds
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+beam_cast / boost / breaker / crash / damage / engine / lance_hit / landing / resonate / reward_gate / rupture / sonic_boom / strike_synth
+
+Strong Wind Blowing  —  Flixberry Entertainment
+https://opengameart.org/content/strong-wind-blowing
+CC-BY 3.0  https://creativecommons.org/licenses/by/3.0/
+drift_charge / wind
+
+Swishes Sound Pack  —  artisticdude
+https://opengameart.org/content/swishes-sound-pack
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+edge_left / edge_right / reward_near / scrape / turn
+
+wind whoosh loop  —  SketchMan3
+https://opengameart.org/content/wind-whoosh-loop
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+wind
